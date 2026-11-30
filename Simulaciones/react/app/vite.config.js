@@ -3,6 +3,6 @@ import { defineConfig } from 'vite'
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: '/eda-2-lchalchi/',
+  base: "/Proyecto-EDA-II",
   plugins: [react()],
 })
